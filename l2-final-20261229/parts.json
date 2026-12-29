@@ -1,0 +1,85 @@
+{
+  "label": "金字塔第三批 L2 成品（V2 OCR 1183 本，12-29 定稿）",
+  "archive_name": "L2_final_20261229.tar.gz",
+  "archive_sha256": "6048d5319ab98ec67b46a677a664f6b117cad41b4b417367ba0cfa7eefc430e7",
+  "bytes": 568039887,
+  "extract_dir": "L2_final",
+  "books": 1183,
+  "units": 27833,
+  "units_with_output": 27833,
+  "index_generated_at": "2026-12-29T05:46:08+00:00",
+  "files": 55668,
+  "uncompressed_bytes": 2579902171,
+  "parts": [
+    {
+      "name": "L2_final_20261229.tar.gz.part-001",
+      "bytes": 41943040,
+      "sha256": "72d235d2377ab552d0e49b616a1817c62915663a0892ede9a6c0edf9e93b3169"
+    },
+    {
+      "name": "L2_final_20261229.tar.gz.part-002",
+      "bytes": 41943040,
+      "sha256": "e41c19d79ec4e0a490648cfc0fc31b1dde157685bb19b7f1167a62182202c494"
+    },
+    {
+      "name": "L2_final_20261229.tar.gz.part-003",
+      "bytes": 41943040,
+      "sha256": "0cff1473573b51f10759c90be07e744c85b178cb40017b35f0320e4b30bb55f3"
+    },
+    {
+      "name": "L2_final_20261229.tar.gz.part-004",
+      "bytes": 41943040,
+      "sha256": "24d385110e44fcf0c63d74d00ba45b5ceef307df15672de2cc507b289e09fc54"
+    },
+    {
+      "name": "L2_final_20261229.tar.gz.part-005",
+      "bytes": 41943040,
+      "sha256": "15e019cd70347b11e27ab6a16bf20b12cf37d7e3d00f7ff0a4a556cc86b6905f"
+    },
+    {
+      "name": "L2_final_20261229.tar.gz.part-006",
+      "bytes": 41943040,
+      "sha256": "c81c9e961c1c3428ea85abd68200a5d7364d942dea1bd761e064d12213d8eb1b"
+    },
+    {
+      "name": "L2_final_20261229.tar.gz.part-007",
+      "bytes": 41943040,
+      "sha256": "9dbb638bb1599c350763e64e61a92cded6c0cd02f7cc7ac7ef8f488f2011997f"
+    },
+    {
+      "name": "L2_final_20261229.tar.gz.part-008",
+      "bytes": 41943040,
+      "sha256": "d7a68872c9b240bd11bf1208e32656fa447f4b02e5d261f2e6aa5b47570daf5a"
+    },
+    {
+      "name": "L2_final_20261229.tar.gz.part-009",
+      "bytes": 41943040,
+      "sha256": "d0371f96d56acba6b43afbadd033477c39525b971138acb9344c7e5e5cea6662"
+    },
+    {
+      "name": "L2_final_20261229.tar.gz.part-010",
+      "bytes": 41943040,
+      "sha256": "d8951ac12b312697204d76ed048e2aacafea428f55f7a568f4b9e9cd8ace9a98"
+    },
+    {
+      "name": "L2_final_20261229.tar.gz.part-011",
+      "bytes": 41943040,
+      "sha256": "df6916dc59b7fdf77d6df5938749b401166e1b40ebc459dcf079ad5f6143e133"
+    },
+    {
+      "name": "L2_final_20261229.tar.gz.part-012",
+      "bytes": 41943040,
+      "sha256": "e21fc8a21c75aed80eae471887ec76b8eaafbe429eb993eacfa527f54b43993b"
+    },
+    {
+      "name": "L2_final_20261229.tar.gz.part-013",
+      "bytes": 41943040,
+      "sha256": "d68464cf4e200af030dfb68c2f4159fa4b4eb2821f813667edabde3f6231c098"
+    },
+    {
+      "name": "L2_final_20261229.tar.gz.part-014",
+      "bytes": 22780367,
+      "sha256": "7cc0058ef27155ad4bd2a4f1a5467fe78c10e29a5fcceb50d4ce024c114802fb"
+    }
+  ]
+}

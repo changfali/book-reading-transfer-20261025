@@ -1,0 +1,35 @@
+{
+  "label": "上一批 L2 成品（剩余文本 500 本，11-02 定稿）",
+  "archive_name": "L2_final_20261102.tar.gz",
+  "archive_sha256": "0b6c480416c14ac6d8daf9e72c58d60f9b4e266b7af69899a45c3bb9e8e72e44",
+  "bytes": 136168031,
+  "extract_dir": "L2_final",
+  "books": 500,
+  "units": 14709,
+  "units_with_output": 14708,
+  "index_generated_at": "2026-11-02T01:49:27+00:00",
+  "files": 29420,
+  "uncompressed_bytes": 538417809,
+  "parts": [
+    {
+      "name": "L2_final_20261102.tar.gz.part-001",
+      "bytes": 41943040,
+      "sha256": "28125a11ef4985e741d0578d43774b1d30cea49f5a743d2f10701190baf9705f"
+    },
+    {
+      "name": "L2_final_20261102.tar.gz.part-002",
+      "bytes": 41943040,
+      "sha256": "a9720892aa33e26d985391c3622d21cf6235db99e04fc5b39485f0968cf7b833"
+    },
+    {
+      "name": "L2_final_20261102.tar.gz.part-003",
+      "bytes": 41943040,
+      "sha256": "48e33c02633db0e1f7e8c0f9c98b56b6f1d51cf2ba21e9530d6100db8b3d5cbf"
+    },
+    {
+      "name": "L2_final_20261102.tar.gz.part-004",
+      "bytes": 10338911,
+      "sha256": "067cdf761b4a779c5c7ee24b8b63c2f4da0b97af0faf769d59633b0188ec9e57"
+    }
+  ]
+}
